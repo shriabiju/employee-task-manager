@@ -1,0 +1,23 @@
+# Environment variables (contains secrets!)
+.env
+
+# Python
+__pycache__/
+*.pyc
+venv/
+env/
+
+# Flask/instance folder
+instance/
+
+# Logs
+logs/
+*.log
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Uploads (user-generated content, usually not tracked)
+uploads/*
+!uploads/.gitkeep
